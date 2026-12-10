@@ -1,6 +1,7 @@
 import { renderToString } from 'react-dom/server'
 import App from './App'
 import ArchivePage from './ArchivePage'
+import WorkApp from './WorkApp'
 import ResumePage from './ResumePage'
 import { UseCasesApp } from './UseCasesApp'
 import { useCases } from './content/useCases'
@@ -12,6 +13,7 @@ import { useCases } from './content/useCases'
 export const pages: Record<string, () => string> = {
   '/': () => renderToString(<App />),
   '/archive/': () => renderToString(<ArchivePage />),
+  '/work/': () => renderToString(<WorkApp />),
   '/resume/': () => renderToString(<ResumePage />),
   '/use-cases/': () => renderToString(<UseCasesApp />),
   ...Object.fromEntries(useCases.map(({ slug }) => [

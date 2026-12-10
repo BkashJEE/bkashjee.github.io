@@ -3,11 +3,11 @@ import { identity } from '../content/projects'
 import { BrandMark } from './BrandMark'
 
 const links = [
-  { id: 'work', href: '/#work', label: 'Work' },
+  { id: 'work', href: '/work/', label: 'Work' },
   { id: 'playbook', href: '/use-cases/', label: 'Playbook' },
   { id: 'archive', href: '/archive/', label: 'All work' },
   { id: 'partners', href: '/partners/', label: 'Partners' },
-  { id: 'about', href: '/#about', label: 'About' },
+  { id: 'about', href: '/work/#about', label: 'About' },
 ] as const
 
 type NavItem = typeof links[number]['id']

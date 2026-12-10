@@ -22,6 +22,7 @@ export default defineConfig(({ isSsrBuild }) => ({
         main: resolve(root, 'index.html'),
         resume: resolve(root, 'resume/index.html'),
         archive: resolve(root, 'archive/index.html'),
+        work: resolve(root, 'work/index.html'),
         partners: resolve(root, 'partners/index.html'),
         useCases: resolve(root, 'use-cases/index.html'),
         ...Object.fromEntries(useCases.map(({ slug }) => [

@@ -548,3 +548,37 @@ input[type="search"]:not(:focus) {
     }
   }
 }
+
+/* ---- Scene story (homepage) ---- */
+/* A feathered veil on the copy side and the floor, never a visible box. */
+.scene-scrim {
+  background:
+    linear-gradient(90deg, color-mix(in oklab, var(--color-ink) 70%, transparent) 0%, color-mix(in oklab, var(--color-ink) 30%, transparent) 38%, transparent 62%),
+    linear-gradient(to bottom, transparent 55%, color-mix(in oklab, var(--color-ink) 75%, transparent) 100%);
+}
+.cover-name {
+  font-size: clamp(5.5rem, min(25vw, 44svh), 26rem);
+  white-space: nowrap;
+}
+@media (max-width: 1023px) {
+  .scene-scrim {
+    background: linear-gradient(to bottom, color-mix(in oklab, var(--color-ink) 25%, transparent) 0%, transparent 30%, color-mix(in oklab, var(--color-ink) 92%, transparent) 72%, var(--color-ink) 100%);
+  }
+  .cover-name { font-size: clamp(5rem, 26vw, 9rem); }
+}
+.menu-dialog[open] {
+  animation: menu-in 0.35s var(--ease-out);
+}
+@keyframes menu-in {
+  from { transform: translateX(24px); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .menu-dialog[open] { animation: none; }
+}
+@media (max-width: 1023px) {
+  /* Phones: the portrait fades into the floor so the copy sits on plain ink. */
+  .cover-portrait {
+    -webkit-mask-image: linear-gradient(to bottom, #000 62%, transparent 98%);
+    mask-image: linear-gradient(to bottom, #000 62%, transparent 98%);
+  }
+}
