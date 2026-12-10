@@ -194,7 +194,7 @@ function PrMeta({ number }: { number: number }) {
   return (
     <span className="flex w-full shrink-0 flex-wrap items-center gap-3 font-mono text-xs text-fg-faint sm:ml-auto sm:w-auto">
       <span className="hidden sm:inline">{date}</span>
-      <span className={`rounded-full border px-2 py-0.5 ${stateStyle[pr.state] ?? stateStyle.open}`}>{pr.state}</span>
+      <span className={`rounded-sm border px-2 py-0.5 ${stateStyle[pr.state] ?? stateStyle.open}`}>{pr.state}</span>
     </span>
   )
 }

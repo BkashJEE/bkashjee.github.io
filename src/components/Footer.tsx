@@ -19,7 +19,7 @@ function CopyEmail() {
     <button
       type="button"
       onClick={copy}
-      className="min-h-11 rounded-full border border-line bg-surface px-4 py-1.5 font-mono text-xs text-fg-dim transition-colors hover:border-accent hover:text-accent"
+      className="min-h-11 rounded-sm border border-line bg-surface px-4 py-1.5 font-mono text-xs text-fg-dim transition-colors hover:border-accent hover:text-accent"
     >
       {copied ? 'Copied ✓' : 'Copy email'}
     </button>
@@ -40,7 +40,7 @@ export function ClosingBlock() {
           <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
             <a
               href={`mailto:${identity.email}`}
-              className="inline-flex min-h-11 items-center rounded-full bg-accent px-5 py-2.5 font-mono text-sm font-medium text-ink transition-colors hover:bg-fg"
+              className="inline-flex min-h-11 items-center btn-cine bg-accent px-5 py-2.5 font-mono text-sm font-medium text-ink transition-colors hover:bg-fg"
             >
               Email me →
             </a>
@@ -48,7 +48,7 @@ export function ClosingBlock() {
               href={identity.xSubscribe}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex min-h-11 items-center rounded-full border border-line px-5 py-2.5 font-mono text-sm text-fg transition-colors hover:border-accent hover:text-accent"
+              className="inline-flex min-h-11 items-center btn-cine border border-line px-5 py-2.5 font-mono text-sm text-fg transition-colors hover:border-accent hover:text-accent"
             >
               Subscribe on X ↗
             </a>

@@ -11,11 +11,11 @@ const ssrDir = join(root, 'dist-ssr')
 const { pages } = await import(pathToFileURL(join(ssrDir, 'entry-server.js')).href)
 const EMPTY_ROOT = '<div id="root"></div>'
 
-// Only Inter is preloaded: it sets the name, the largest text on the first
+// Only General Sans is preloaded: it sets the name, the largest text on the first
 // screen. JetBrains Mono sets small labels, where a late swap barely shows,
 // and preloading it too made the two fonts split the connection.
 const assets = readdirSync(join(root, 'dist', 'assets'))
-const fontPreloads = [/^inter-latin-wght-normal-.*\.woff2$/]
+const fontPreloads = [/^general-sans-latin-wght-.*\.woff2$/]
   .map((re) => assets.find((f) => re.test(f)))
   .filter(Boolean)
   .map((f) => `<link rel="preload" as="font" type="font/woff2" href="/assets/${f}" crossorigin>`)

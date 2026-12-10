@@ -125,7 +125,7 @@ export function Hero() {
               </div>
             </motion.div>
             <motion.h1
-              className="font-display text-[clamp(3.25rem,10vw,8rem)] leading-[0.95]"
+              className="font-display display-caps text-[clamp(3.5rem,11.5vw,9.5rem)]"
               style={live ? { scale: nameScale, x: nameX, transformOrigin: '0% 50%' } : undefined}
             >
               {/* Each word slides up out of its own clip; the right padding keeps
@@ -160,10 +160,10 @@ export function Hero() {
               <div className="hero-rise mt-4 sm:mt-8 lg:mt-10" style={{ '--d': '0.35s' } as React.CSSProperties}>
                 <div className="pointer-events-auto flex flex-col items-start gap-2 font-mono text-[13px]">
                   <div className="flex flex-wrap items-center gap-3">
-                    <a href={identity.xSubscribe} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-accent px-5 py-2.5 font-medium text-ink transition-colors hover:bg-fg">
+                    <a href={identity.xSubscribe} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center btn-cine bg-accent px-5 py-2.5 font-medium text-ink transition-colors hover:bg-fg">
                       Subscribe on X ↗
                     </a>
-                    <a href="#work" className="inline-flex min-h-11 items-center rounded-full border border-line px-5 py-2.5 text-fg transition-colors hover:border-fg">
+                    <a href="#work" className="inline-flex min-h-11 items-center btn-cine border border-line px-5 py-2.5 text-fg transition-colors hover:border-fg">
                       Selected work ↓
                     </a>
                   </div>
@@ -220,7 +220,7 @@ export function Hero() {
                   {plugins.length} plugins and tools. <span className="text-accent">All public on GitHub.</span>
                 </p>
                 <div className="pointer-events-auto mt-7 flex flex-wrap items-center gap-3 font-mono text-[13px]">
-                  <a href={identity.xSubscribe} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center rounded-full bg-accent px-5 py-2.5 font-medium text-ink transition-colors hover:bg-fg">
+                  <a href={identity.xSubscribe} target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center btn-cine bg-accent px-5 py-2.5 font-medium text-ink transition-colors hover:bg-fg">
                     Subscribe on X ↗
                   </a>
                   <a href="#subscribe" className="link-sweep inline-flex min-h-11 items-center text-fg-dim hover:text-fg">

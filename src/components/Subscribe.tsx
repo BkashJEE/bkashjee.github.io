@@ -28,7 +28,7 @@ export function Subscribe() {
             href={identity.xSubscribe}
             target="_blank"
             rel="noreferrer"
-            className="mt-8 inline-flex min-h-11 items-center rounded-full bg-accent px-6 py-3 font-mono text-sm font-medium text-ink transition-colors hover:bg-fg"
+            className="mt-8 inline-flex min-h-11 items-center btn-cine bg-accent px-6 py-3 font-mono text-sm font-medium text-ink transition-colors hover:bg-fg"
           >
             Subscribe on X ↗
           </a>
