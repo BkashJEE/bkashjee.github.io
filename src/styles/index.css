@@ -161,6 +161,40 @@ input[type="search"]:not(:focus) {
   background: radial-gradient(42rem 42rem at 18% 22%, color-mix(in oklab, var(--color-accent) 9%, transparent), transparent 68%);
 }
 
+/*
+ * Hero scene planes. The plate is the far wall of the lab; the haze is the
+ * near air, screen-blended so a light-on-black image needs no cutout.
+ */
+.hero-plate {
+  background:
+    linear-gradient(90deg, color-mix(in oklab, var(--color-ink) 82%, transparent) 0%, color-mix(in oklab, var(--color-ink) 55%, transparent) 42%, transparent 72%),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-ink) 35%, transparent), var(--color-ink) 97%),
+    image-set(url('/assets/scene/lab-plate.webp') type('image/webp')) center 60% / cover no-repeat,
+    var(--color-ink);
+}
+.hero-haze {
+  mix-blend-mode: screen;
+  background: image-set(url('/assets/scene/haze-front.webp') type('image/webp')) right bottom / cover no-repeat;
+}
+@media (max-width: 1280px) {
+  .hero-plate {
+    background:
+      linear-gradient(90deg, color-mix(in oklab, var(--color-ink) 82%, transparent) 0%, color-mix(in oklab, var(--color-ink) 55%, transparent) 42%, transparent 72%),
+      linear-gradient(to bottom, color-mix(in oklab, var(--color-ink) 35%, transparent), var(--color-ink) 97%),
+      image-set(url('/assets/scene/lab-plate-1280.webp') type('image/webp')) center 60% / cover no-repeat,
+      var(--color-ink);
+  }
+  .hero-haze {
+    background-image: image-set(url('/assets/scene/haze-front-1280.webp') type('image/webp'));
+  }
+}
+@media (max-width: 1023px) {
+  /* Phones: the plate only, dimmer, so the stacked copy stays the subject. */
+  .hero-plate {
+    opacity: 0.55;
+  }
+}
+
 /* Static branching illustration behind the Playbook hero. */
 .playbook-network {
   position: absolute;
