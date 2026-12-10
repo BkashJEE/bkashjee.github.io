@@ -44,6 +44,14 @@ export function ClosingBlock() {
             >
               Email me →
             </a>
+            <a
+              href={identity.xSubscribe}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex min-h-11 items-center rounded-full border border-line px-5 py-2.5 font-mono text-sm text-fg transition-colors hover:border-accent hover:text-accent"
+            >
+              Subscribe on X ↗
+            </a>
             <a href={`mailto:${identity.email}`} className="link-sweep inline-flex min-h-11 items-center break-all font-mono text-sm text-fg-dim hover:text-fg">
               {identity.email}
             </a>

@@ -19,6 +19,8 @@ export const identity = {
   email: 'bkashjee@gmail.com',
   github: 'https://github.com/BkashJEE',
   x: 'https://x.com/BkashJosi',
+  // X creator subscriptions checkout for @BkashJosi.
+  xSubscribe: 'https://x.com/BkashJosi/creator-subscriptions/subscribe',
   site: siteConfig.url,
   available: 'Open to launch films and real-run demo posts for AI tools',
   availableUpdated: '2026-11',

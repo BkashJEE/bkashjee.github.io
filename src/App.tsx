@@ -3,6 +3,7 @@ import { caseStudies } from './content/projects'
 import { ScrollProgress } from './motion/ScrollProgress'
 import { SiteNav } from './components/SiteNav'
 import { Hero } from './components/Hero'
+import { Subscribe } from './components/Subscribe'
 import { SectionHeading } from './components/SectionHeading'
 import { CaseStudy } from './components/CaseStudy'
 import { Plugins } from './components/Plugins'
@@ -21,6 +22,7 @@ export default function App() {
       <SiteNav />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <Subscribe />
         <section id="work" className="relative overflow-clip pt-8">
           <HomeDivider />
           <SectionHeading eyebrow="Selected work" title="Projects, built and shipped" />

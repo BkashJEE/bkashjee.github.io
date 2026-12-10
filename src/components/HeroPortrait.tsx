@@ -110,7 +110,7 @@ export function HeroPortrait() {
 
   return (
     <div
-      className="hero-lift absolute bottom-0 right-[2%] hidden w-[38%] max-w-[560px] lg:block"
+      className="hero-lift pointer-events-auto absolute bottom-0 right-[2%] hidden w-[38%] max-w-[560px] lg:block"
       style={{ perspective: 1400 }}
     >
       {glow}
