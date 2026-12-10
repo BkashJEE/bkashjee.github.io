@@ -171,7 +171,9 @@ function LiveScene({ scene, index, p, live }: { scene: Scene; index: number; p: 
   const scale = useTransform(p, [Math.max(0, a - F), Math.min(1, b + F)], [1.0, 1.14])
   const copyOpacity = useTransform(
     p,
-    first ? [0, b - 2.6 * F, b - 1.2 * F] : last ? [a + 0.6 * F, a + 2 * F, 1] : [a + 0.6 * F, a + 2 * F, b - 2.6 * F, b - 1.2 * F],
+    // Text holds from a+F to b-F (about 60% of the segment) and is fully out
+    // before the plates cross, so two scenes' words never share the frame.
+    first ? [0, b - F, b - 0.2 * F] : last ? [a + 0.2 * F, a + F, 1] : [a + 0.2 * F, a + F, b - F, b - 0.2 * F],
     first ? [1, 1, 0] : last ? [0, 1, 1] : [0, 1, 1, 0],
   )
   const copyY = useTransform(p, [a, b], first ? ['0px', '-60px'] : ['40px', '-40px'])
@@ -218,9 +220,12 @@ function LiveScene({ scene, index, p, live }: { scene: Scene; index: number; p: 
 function CoverLayers({ p, live }: { p: MotionValue<number>; live: boolean }) {
   const end = 1 / N + F
   const nameY = useTransform(p, [0, end], ['0%', '-22%'])
-  const nameOpacity = useTransform(p, [0, end * 0.55, end * 0.85], [1, 1, 0])
+  const nameOpacity = useTransform(p, [0, 1 / N - 1.6 * F, 1 / N - 0.4 * F], [1, 1, 0])
   const portraitY = useTransform(p, [0, end], ['0%', '18%'])
   const portraitScale = useTransform(p, [0, end], [1, 1.12])
+  // The portrait leaves with the cover text, before the next room fades in,
+  // so it never ghosts over scene two.
+  const portraitOpacity = useTransform(p, [0, 1 / N - F, 1 / N - 0.2 * F], [1, 1, 0])
   return (
     <>
       <motion.p
@@ -238,7 +243,7 @@ function CoverLayers({ p, live }: { p: MotionValue<number>; live: boolean }) {
           height={1080}
           fetchPriority="high"
           className="cover-portrait h-[46svh] w-auto max-w-none select-none lg:h-[86svh]"
-          style={live ? { y: portraitY, scale: portraitScale, transformOrigin: '50% 100%' } : undefined}
+          style={live ? { y: portraitY, scale: portraitScale, opacity: portraitOpacity, transformOrigin: '50% 100%' } : undefined}
         />
       </div>
     </>
