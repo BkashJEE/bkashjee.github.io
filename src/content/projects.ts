@@ -13,8 +13,8 @@ const upstream = github.upstream
 
 export const identity = {
   name: 'Bikash Joshi',
-  role: 'AI Enthusiast',
-  roleLine: 'AI enthusiast — desktop apps, web, and AI agent systems',
+  role: 'Builder of agent tools',
+  roleLine: 'Builder of agent tools: desktop apps, web, and AI agent systems',
   bio: 'I build desktop tools and AI agent plugins. I made ScreenPolish, a screen recorder that polishes your recordings for you, and I maintain Hermes Agent Archive, a source-attributed collection of Hermes Agent workflows and skills.',
   email: 'bkashjee@gmail.com',
   github: 'https://github.com/BkashJEE',
