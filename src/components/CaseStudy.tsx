@@ -8,7 +8,7 @@ function StarBadge({ href }: { href: string }) {
   const stars = plugins.find((p) => p.repo === href)?.stars ?? 0
   if (!stars) return null
   return (
-    <span className="rounded-full border border-accent/40 bg-accent/10 px-2.5 py-0.5 text-xs text-accent" title="GitHub stars">
+    <span className="rounded-sm border border-accent/40 bg-accent/10 px-2.5 py-0.5 text-xs text-accent" title="GitHub stars">
       ★ <CountUp value={stars} className="tabular-nums" /> on GitHub
     </span>
   )
@@ -224,7 +224,7 @@ export function CaseStudy({ study, flip, eagerImage }: { study: CaseStudyData; f
   const techChips = (tech: string[]) => (
     <ul className="mt-5 flex flex-wrap gap-2" aria-label={`${study.name} technologies`}>
       {tech.map((t) => (
-        <li key={t} className="rounded-full border border-line bg-surface px-3 py-1 font-mono text-xs text-fg-dim">{t}</li>
+        <li key={t} className="rounded-sm border border-line bg-surface px-3 py-1 font-mono text-xs text-fg-dim">{t}</li>
       ))}
     </ul>
   )
@@ -244,7 +244,7 @@ export function CaseStudy({ study, flip, eagerImage }: { study: CaseStudyData; f
           </div>
           <div className="flex flex-wrap items-center gap-3 font-mono text-[13px]">
             {study.link?.href.startsWith('https://github.com/') && <StarBadge href={study.link.href} />}
-            {study.sourceNote && <span className="rounded-full border border-line px-3 py-1 text-fg-dim">{study.sourceNote}</span>}
+            {study.sourceNote && <span className="rounded-sm border border-line px-3 py-1 text-fg-dim">{study.sourceNote}</span>}
             {study.stat && <span className="text-fg-dim">{study.stat}</span>}
           </div>
         </header>
@@ -294,7 +294,7 @@ export function CaseStudy({ study, flip, eagerImage }: { study: CaseStudyData; f
               {fullCaseSlug && (
                 <a
                   href={`/use-cases/${fullCaseSlug}/`}
-                  className="inline-flex min-h-11 items-center rounded-full bg-accent px-5 py-2.5 font-mono text-[13px] font-medium text-ink transition-colors hover:bg-fg"
+                  className="inline-flex min-h-11 items-center btn-cine bg-accent px-5 py-2.5 font-mono text-[13px] font-medium text-ink transition-colors hover:bg-fg"
                 >
                   View full case study →
                 </a>
@@ -304,7 +304,7 @@ export function CaseStudy({ study, flip, eagerImage }: { study: CaseStudyData; f
                   href={study.link.href}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex min-h-11 items-center rounded-full border border-line px-5 py-2.5 font-mono text-[13px] text-fg transition-colors hover:border-accent hover:text-accent"
+                  className="inline-flex min-h-11 items-center btn-cine border border-line px-5 py-2.5 font-mono text-[13px] text-fg transition-colors hover:border-accent hover:text-accent"
                 >
                   {study.link.label} ↗
                 </a>

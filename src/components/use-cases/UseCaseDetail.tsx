@@ -9,7 +9,7 @@ const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', {
 
 function ExternalLink({ href, children }: { href: string; children: string }) {
   const external = href.startsWith('http')
-  return <a href={href} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined} className="rounded-full border border-line px-4 py-2.5 font-mono text-xs text-fg transition-colors hover:border-accent hover:text-accent">{children} ↗</a>
+  return <a href={href} target={external ? '_blank' : undefined} rel={external ? 'noreferrer' : undefined} className="btn-cine border border-line px-4 py-2.5 font-mono text-xs text-fg transition-colors hover:border-accent hover:text-accent">{children} ↗</a>
 }
 
 export function UseCaseDetail({ entry }: { entry: UseCaseEntry }) {

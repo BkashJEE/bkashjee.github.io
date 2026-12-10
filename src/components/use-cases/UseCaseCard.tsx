@@ -39,7 +39,7 @@ export function UseCaseCard({ entry }: { entry: UseCaseEntry }) {
         <p className="mt-3 text-base leading-7 text-fg-dim">{entry.description}</p>
         <div className="mt-5 flex flex-wrap gap-2" aria-label="Tools">
           {entry.tools.slice(0, 3).map((tool) => (
-            <span key={tool} className="rounded-full border border-line px-2.5 py-1 font-mono text-xs text-fg-dim">{tool}</span>
+            <span key={tool} className="rounded-sm border border-line px-2.5 py-1 font-mono text-xs text-fg-dim">{tool}</span>
           ))}
           {entry.tools.length > 3 && <span className="px-1 py-1 font-mono text-xs text-fg-dim">+{entry.tools.length - 3}</span>}
         </div>

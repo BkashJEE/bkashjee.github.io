@@ -162,7 +162,7 @@ export function UseCasesDirectory() {
               <div className="rounded-xl border border-dashed border-line px-6 py-20 text-center">
                 <p className="font-display text-2xl text-fg">No use cases match.</p>
                 <p className="mt-2 text-sm text-fg-dim">Try a different term or clear the category filter.</p>
-                <button type="button" onClick={reset} className="mt-6 rounded-full border border-line px-5 py-2.5 font-mono text-xs text-fg transition-colors hover:border-accent hover:text-accent">Clear filters</button>
+                <button type="button" onClick={reset} className="mt-6 btn-cine border border-line px-5 py-2.5 font-mono text-xs text-fg transition-colors hover:border-accent hover:text-accent">Clear filters</button>
               </div>
             )}
           </div>

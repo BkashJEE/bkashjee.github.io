@@ -250,7 +250,7 @@ function AskStrip({ tab }: { tab: MostViewedTab }) {
         href={href}
         target="_blank"
         rel="noreferrer"
-        className="shrink-0 rounded-full border border-accent/50 px-5 py-2.5 text-center font-mono text-xs text-accent transition-colors hover:bg-accent/10"
+        className="shrink-0 btn-cine border border-accent/50 px-5 py-2.5 text-center font-mono text-xs text-accent transition-colors hover:bg-accent/10"
       >
         Share your build on X ↗
       </a>
@@ -307,7 +307,7 @@ export function MostViewed() {
                 setTab(t.id)
                 setExpanded(false)
               }}
-              className={`shrink-0 rounded-full border px-4 py-2 font-mono text-xs transition-colors ${
+              className={`shrink-0 rounded-sm border px-4 py-2 font-mono text-xs transition-colors ${
                 selected ? 'border-accent bg-accent/10 text-accent' : 'border-line text-fg-dim hover:border-fg-faint hover:text-fg'
               }`}
             >
@@ -323,14 +323,14 @@ export function MostViewed() {
 
       <div className="mt-5 flex flex-wrap items-center justify-between gap-4">
         <p className="max-w-2xl leading-relaxed text-fg-dim">{active.blurb}</p>
-        <div className="flex items-center gap-1 rounded-full border border-line p-1" role="group" aria-label="Sort entries">
+        <div className="flex items-center gap-1 rounded-sm border border-line p-1" role="group" aria-label="Sort entries">
           {sortModes.map((m) => (
             <button
               key={m.id}
               type="button"
               aria-pressed={sort === m.id}
               onClick={() => setSort(m.id)}
-              className={`rounded-full px-3 py-1.5 font-mono text-xs transition-colors ${
+              className={`rounded-sm px-3 py-1.5 font-mono text-xs transition-colors ${
                 sort === m.id ? 'bg-raised text-fg' : 'text-fg-faint hover:text-fg'
               }`}
             >
@@ -360,7 +360,7 @@ export function MostViewed() {
           href={audience.profileUrl}
           target="_blank"
           rel="noreferrer"
-          className="rounded-full bg-accent px-5 py-3 text-center font-mono text-[13px] font-medium text-ink transition-opacity hover:opacity-90 sm:ml-auto sm:py-2.5"
+          className="btn-cine bg-accent px-5 py-3 text-center font-mono text-[13px] font-medium text-ink transition-opacity hover:opacity-90 sm:ml-auto sm:py-2.5"
         >
           Follow {audience.handle}
         </a>
@@ -387,7 +387,7 @@ export function MostViewed() {
               setExpanded((v) => !v)
               if (expanded) document.getElementById(entries[0].id)?.focus()
             }}
-            className="inline-flex min-h-11 items-center rounded-full border border-line px-5 font-mono text-xs text-fg-dim transition-colors hover:border-accent hover:text-accent"
+            className="inline-flex min-h-11 items-center btn-cine border border-line px-5 font-mono text-xs text-fg-dim transition-colors hover:border-accent hover:text-accent"
           >
             {expanded ? 'Show fewer' : `Show all ${entries.length} in ${active.label}`}
           </button>
